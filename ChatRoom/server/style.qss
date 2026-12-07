@@ -1,0 +1,199 @@
+QWidget {
+    color: #e7eefc;
+    font-family: "Microsoft YaHei UI", "Segoe UI", sans-serif;
+    font-size: 13px;
+}
+
+QWidget#root {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #0b1120, stop:0.55 #101827, stop:1 #0d1727);
+}
+
+QFrame#headerCard, QFrame#controlCard, QFrame#panelCard {
+    background: rgba(23, 34, 55, 225);
+    border: 1px solid #2a3953;
+    border-radius: 14px;
+}
+
+QFrame#headerCard {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(30, 48, 77, 245), stop:1 rgba(19, 31, 51, 240));
+}
+
+QLabel#brandMark {
+    color: #07111f;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #67e8f9, stop:1 #2dd4bf);
+    border-radius: 13px;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+QLabel#title {
+    color: #f5f8ff;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+QLabel#subtitle, QLabel#hint, QLabel#footer {
+    color: #8fa4c5;
+}
+
+QLabel#subtitle {
+    font-size: 12px;
+}
+
+QLabel#statePill {
+    color: #9aabc5;
+    background: #202c42;
+    border: 1px solid #3b4b69;
+    border-radius: 16px;
+    padding: 8px 14px;
+    font-weight: 700;
+}
+
+QLabel#statePill[running="true"] {
+    color: #6ee7b7;
+    background: rgba(16, 185, 129, 32);
+    border: 1px solid #23866b;
+}
+
+QLabel#fieldLabel, QLabel#countCaption {
+    color: #b4c3dc;
+    font-weight: 600;
+}
+
+QSpinBox#portSpin {
+    background: #101a2b;
+    border: 1px solid #3a4b69;
+    border-radius: 8px;
+    padding: 0 12px;
+    selection-background-color: #155e75;
+}
+
+QSpinBox#portSpin:disabled {
+    color: #7284a2;
+    background: #131d2e;
+}
+
+QPushButton#primaryButton {
+    color: #06121f;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #67e8f9, stop:1 #2dd4bf);
+    border: none;
+    border-radius: 9px;
+    padding: 0 22px;
+    font-weight: 700;
+}
+
+QPushButton#primaryButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #8bf0ff, stop:1 #5eead4);
+}
+
+QPushButton#primaryButton:pressed {
+    background: #22b8cf;
+}
+
+QPushButton#primaryButton[running="true"] {
+    color: #fecdd3;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #9f1239, stop:1 #be123c);
+}
+
+QPushButton#primaryButton[running="true"]:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #be123c, stop:1 #e11d48);
+}
+
+QPushButton#ghostButton {
+    color: #9fb3d5;
+    background: transparent;
+    border: 1px solid #3a4b69;
+    border-radius: 7px;
+    padding: 5px 13px;
+}
+
+QPushButton#ghostButton:hover {
+    color: #dbeafe;
+    background: #263651;
+    border-color: #536b93;
+}
+
+QFrame#countBox {
+    background: #111d30;
+    border: 1px solid #304262;
+    border-radius: 10px;
+}
+
+QLabel#countNumber {
+    color: #67e8f9;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+QLabel#sectionTitle {
+    color: #f1f5ff;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+QListWidget#userList {
+    background: #101a2b;
+    border: 1px solid #2b3b58;
+    border-radius: 10px;
+    padding: 8px;
+    outline: none;
+}
+
+QListWidget#userList::item {
+    color: #d7e4fa;
+    background: #18253b;
+    border: 1px solid #293a57;
+    border-radius: 7px;
+    padding: 9px 11px;
+    margin: 2px 0;
+}
+
+QListWidget#userList::item:hover {
+    background: #213452;
+    border-color: #3b5b83;
+}
+
+QPlainTextEdit#logView {
+    background: #0b1422;
+    border: 1px solid #2b3b58;
+    border-radius: 10px;
+    padding: 12px;
+    selection-background-color: #155e75;
+    selection-color: #f0fdff;
+}
+
+QScrollBar:vertical {
+    background: transparent;
+    width: 9px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical {
+    background: #344966;
+    border-radius: 4px;
+    min-height: 28px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #4b648a;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+
+QLabel#footer {
+    font-size: 11px;
+    padding-left: 3px;
+}
