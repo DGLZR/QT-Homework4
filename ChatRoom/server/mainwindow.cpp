@@ -43,6 +43,7 @@ MainWindow::MainWindow(QWidget *parent)
     mark->setObjectName(QStringLiteral("brandMark"));
     mark->setAlignment(Qt::AlignCenter);
     mark->setFixedSize(52, 52);
+    headerLayout->addWidget(mark);
 
     auto *titleBox = new QVBoxLayout;
     titleBox->setSpacing(3);
