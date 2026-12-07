@@ -24,3 +24,7 @@ Thumbs.db
 desktop.ini
 .DS_Store
 _work/
+
+# 可执行运行包
+*.zip
+
